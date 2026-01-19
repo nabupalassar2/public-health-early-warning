@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environments
+venv/
+.env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data (raw and processed should not be committed)
+data/raw/*
+data/processed/*
+
+# OS
+.DS_Store
+Thumbs.db

@@ -1,0 +1,6 @@
+# Statistical Modelling
+scipy>=1.10.0
+statsmodels>=0.14.0
+
+# Machine Learning (limited use)
+scikit-learn>=1.2.0
